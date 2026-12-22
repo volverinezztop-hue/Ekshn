@@ -6,7 +6,7 @@
         android:allowBackup="true"
         android:label="CYBER VOID 3D"
         android:hardwareAccelerated="true"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
+        android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
         <activity
             android:name=".MainActivity"
             android:exported="true"
